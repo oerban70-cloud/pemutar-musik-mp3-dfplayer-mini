@@ -7,7 +7,7 @@ perintah lewat UART: main/jeda, lagu berikut/sebelumnya, dan naik-turun
 volume. Lima tombol fisik mengatur semuanya, dan layar LCD 16x2
 menampilkan nomor lagu, status putar/jeda, dan volume.
 
-Video penjelasan (60 detik): link menyusul setelah upload
+Video penjelasan (60 detik): https://youtube.com/shorts/hKvbxUYnxZk
 
 ## Cara kerja
 
